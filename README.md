@@ -77,8 +77,7 @@ Pure frontend.
 
 Add your deployed link here:
 
-https://your-live-site.com
-
+https://promise-day-kappa.vercel.app/
 
 ---
 
@@ -86,7 +85,7 @@ https://your-live-site.com
 
 View full source here:
 
-https://github.com/YOUR_USERNAME/YOUR_REPO_NAME
+https://github.com/misrapk/Promise-day
 
 ---
 
